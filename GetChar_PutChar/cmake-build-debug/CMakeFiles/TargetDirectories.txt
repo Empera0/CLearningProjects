@@ -1,0 +1,3 @@
+F:/CLearningProjects/GetChar_PutChar/cmake-build-debug/CMakeFiles/GetChar_PutChar.dir
+F:/CLearningProjects/GetChar_PutChar/cmake-build-debug/CMakeFiles/edit_cache.dir
+F:/CLearningProjects/GetChar_PutChar/cmake-build-debug/CMakeFiles/rebuild_cache.dir
