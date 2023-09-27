@@ -1,0 +1,3 @@
+F:/CLearningProjects/HelloWorld/cmake-build-debug/CMakeFiles/CLearningProjects.dir
+F:/CLearningProjects/HelloWorld/cmake-build-debug/CMakeFiles/edit_cache.dir
+F:/CLearningProjects/HelloWorld/cmake-build-debug/CMakeFiles/rebuild_cache.dir
