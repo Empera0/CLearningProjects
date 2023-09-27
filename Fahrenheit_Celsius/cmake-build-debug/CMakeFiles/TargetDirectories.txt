@@ -1,0 +1,3 @@
+F:/CLearningProjects/Fahrenheit_Celsius/cmake-build-debug/CMakeFiles/Fahrenheit_Celsius.dir
+F:/CLearningProjects/Fahrenheit_Celsius/cmake-build-debug/CMakeFiles/edit_cache.dir
+F:/CLearningProjects/Fahrenheit_Celsius/cmake-build-debug/CMakeFiles/rebuild_cache.dir
